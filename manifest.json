@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Roblox Tools",
+  "version": "1.1",
+  "description": "A productivity dashboard and utility tool for roblox.com.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "cookies" 
+  ],
+  "host_permissions": [
+    "*://*.roblox.com/*",
+    "*://discord.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Roblox Utility"
+  }
+}
